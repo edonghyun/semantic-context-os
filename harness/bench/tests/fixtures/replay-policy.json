@@ -1,0 +1,6 @@
+{
+  "version": "synthetic-replay-only",
+  "min_success_per_run": 4,
+  "noise_ms": 2,
+  "meaningful_ms": 5
+}

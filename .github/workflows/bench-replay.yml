@@ -1,0 +1,19 @@
+name: benchmark-replay
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - name: Replay saved HTTP search samples and verify verdicts
+        run: python3 -m unittest discover -s harness/bench/tests -v

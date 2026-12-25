@@ -1,0 +1,297 @@
+{
+  "artifacts": {
+    "base": "harness/bench/baselines/2026-12-09/A.json",
+    "candidate": "harness/bench/baselines/2026-12-09/B.json",
+    "policy": null
+  },
+  "axis": "aa",
+  "base": {
+    "attempted": 600,
+    "correctness": "pass",
+    "counts": {
+      "http_error": 0,
+      "mcp_error": 0,
+      "ok": 600,
+      "timeout": 0,
+      "transport_error": 0
+    },
+    "p95_ms": 5.522583,
+    "recall_at_k": 1.0,
+    "scheduled": 600,
+    "success": 600,
+    "violations": []
+  },
+  "base_run_id": "a5101ff2-3ca3-478e-b211-d1066fc4db9f",
+  "candidate": {
+    "attempted": 600,
+    "correctness": "pass",
+    "counts": {
+      "http_error": 0,
+      "mcp_error": 0,
+      "ok": 600,
+      "timeout": 0,
+      "transport_error": 0
+    },
+    "p95_ms": 5.389041,
+    "recall_at_k": 1.0,
+    "scheduled": 600,
+    "success": 600,
+    "violations": []
+  },
+  "candidate_run_id": "e1d1b44e-a3c0-4352-8289-85e9caf6c3e1",
+  "comparable": true,
+  "correctness": "pass",
+  "delta_ms": {
+    "max": 0.7395009999999997,
+    "median": -0.43377050000000006,
+    "min": -0.5606670000000005
+  },
+  "delta_percent": {
+    "max": 15.925652821668674,
+    "median": -7.817408917587805,
+    "min": -9.934739080357941
+  },
+  "format_version": 1,
+  "latency_verdict": "held",
+  "pairs": [
+    {
+      "base": {
+        "attempted": 100,
+        "correctness": "pass",
+        "counts": {
+          "http_error": 0,
+          "mcp_error": 0,
+          "ok": 100,
+          "timeout": 0,
+          "transport_error": 0
+        },
+        "order": "AB",
+        "p95_ms": 5.791542,
+        "recall_at_k": 1.0,
+        "scheduled": 100,
+        "success": 100,
+        "violations": []
+      },
+      "candidate": {
+        "attempted": 100,
+        "correctness": "pass",
+        "counts": {
+          "http_error": 0,
+          "mcp_error": 0,
+          "ok": 100,
+          "timeout": 0,
+          "transport_error": 0
+        },
+        "order": "AB",
+        "p95_ms": 5.366709,
+        "recall_at_k": 1.0,
+        "scheduled": 100,
+        "success": 100,
+        "violations": []
+      },
+      "delta_ms": -0.42483299999999957,
+      "delta_percent": -7.335403939054566,
+      "pair": 1
+    },
+    {
+      "base": {
+        "attempted": 100,
+        "correctness": "pass",
+        "counts": {
+          "http_error": 0,
+          "mcp_error": 0,
+          "ok": 100,
+          "timeout": 0,
+          "transport_error": 0
+        },
+        "order": "BA",
+        "p95_ms": 5.809583,
+        "recall_at_k": 1.0,
+        "scheduled": 100,
+        "success": 100,
+        "violations": []
+      },
+      "candidate": {
+        "attempted": 100,
+        "correctness": "pass",
+        "counts": {
+          "http_error": 0,
+          "mcp_error": 0,
+          "ok": 100,
+          "timeout": 0,
+          "transport_error": 0
+        },
+        "order": "BA",
+        "p95_ms": 5.252708,
+        "recall_at_k": 1.0,
+        "scheduled": 100,
+        "success": 100,
+        "violations": []
+      },
+      "delta_ms": -0.5568749999999998,
+      "delta_percent": -9.585455617038258,
+      "pair": 2
+    },
+    {
+      "base": {
+        "attempted": 100,
+        "correctness": "pass",
+        "counts": {
+          "http_error": 0,
+          "mcp_error": 0,
+          "ok": 100,
+          "timeout": 0,
+          "transport_error": 0
+        },
+        "order": "AB",
+        "p95_ms": 5.576375,
+        "recall_at_k": 1.0,
+        "scheduled": 100,
+        "success": 100,
+        "violations": []
+      },
+      "candidate": {
+        "attempted": 100,
+        "correctness": "pass",
+        "counts": {
+          "http_error": 0,
+          "mcp_error": 0,
+          "ok": 100,
+          "timeout": 0,
+          "transport_error": 0
+        },
+        "order": "AB",
+        "p95_ms": 5.785791,
+        "recall_at_k": 1.0,
+        "scheduled": 100,
+        "success": 100,
+        "violations": []
+      },
+      "delta_ms": 0.20941600000000005,
+      "delta_percent": 3.7554145838470343,
+      "pair": 3
+    },
+    {
+      "base": {
+        "attempted": 100,
+        "correctness": "pass",
+        "counts": {
+          "http_error": 0,
+          "mcp_error": 0,
+          "ok": 100,
+          "timeout": 0,
+          "transport_error": 0
+        },
+        "order": "BA",
+        "p95_ms": 5.334208,
+        "recall_at_k": 1.0,
+        "scheduled": 100,
+        "success": 100,
+        "violations": []
+      },
+      "candidate": {
+        "attempted": 100,
+        "correctness": "pass",
+        "counts": {
+          "http_error": 0,
+          "mcp_error": 0,
+          "ok": 100,
+          "timeout": 0,
+          "transport_error": 0
+        },
+        "order": "BA",
+        "p95_ms": 4.8915,
+        "recall_at_k": 1.0,
+        "scheduled": 100,
+        "success": 100,
+        "violations": []
+      },
+      "delta_ms": -0.44270800000000055,
+      "delta_percent": -8.299413896121045,
+      "pair": 4
+    },
+    {
+      "base": {
+        "attempted": 100,
+        "correctness": "pass",
+        "counts": {
+          "http_error": 0,
+          "mcp_error": 0,
+          "ok": 100,
+          "timeout": 0,
+          "transport_error": 0
+        },
+        "order": "AB",
+        "p95_ms": 5.6435,
+        "recall_at_k": 1.0,
+        "scheduled": 100,
+        "success": 100,
+        "violations": []
+      },
+      "candidate": {
+        "attempted": 100,
+        "correctness": "pass",
+        "counts": {
+          "http_error": 0,
+          "mcp_error": 0,
+          "ok": 100,
+          "timeout": 0,
+          "transport_error": 0
+        },
+        "order": "AB",
+        "p95_ms": 5.082833,
+        "recall_at_k": 1.0,
+        "scheduled": 100,
+        "success": 100,
+        "violations": []
+      },
+      "delta_ms": -0.5606670000000005,
+      "delta_percent": -9.934739080357941,
+      "pair": 5
+    },
+    {
+      "base": {
+        "attempted": 100,
+        "correctness": "pass",
+        "counts": {
+          "http_error": 0,
+          "mcp_error": 0,
+          "ok": 100,
+          "timeout": 0,
+          "transport_error": 0
+        },
+        "order": "BA",
+        "p95_ms": 4.643458,
+        "recall_at_k": 1.0,
+        "scheduled": 100,
+        "success": 100,
+        "violations": []
+      },
+      "candidate": {
+        "attempted": 100,
+        "correctness": "pass",
+        "counts": {
+          "http_error": 0,
+          "mcp_error": 0,
+          "ok": 100,
+          "timeout": 0,
+          "transport_error": 0
+        },
+        "order": "BA",
+        "p95_ms": 5.382959,
+        "recall_at_k": 1.0,
+        "scheduled": 100,
+        "success": 100,
+        "violations": []
+      },
+      "delta_ms": 0.7395009999999997,
+      "delta_percent": 15.925652821668674,
+      "pair": 6
+    }
+  ],
+  "policy": null,
+  "reasons": [
+    "uncalibrated_policy"
+  ],
+  "replay_command": "harness/bench/bench compare harness/bench/baselines/2026-12-09/A.json harness/bench/baselines/2026-12-09/B.json --axis auto"
+}

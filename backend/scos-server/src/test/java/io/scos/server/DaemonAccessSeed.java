@@ -125,7 +125,7 @@ final class DaemonAccessSeed {
     return new AccessKey(AccessKey.Kind.GROUP, SOURCE, user + "-team");
   }
 
-  private void document(String id, Set<AccessKey> keys) {
+  void document(String id, Set<AccessKey> keys) {
     document(id, SOURCE, DocumentAcl.Status.OK, keys);
   }
 

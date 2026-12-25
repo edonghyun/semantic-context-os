@@ -1,0 +1,77 @@
+{
+  "format_version": 1,
+  "run_id": "replay-repeat",
+  "experiment_id": "synthetic-replay-1",
+  "arm": "B",
+  "build_sha256": "395aa0b0e625728f6ee72ac23c267dbd4a7b95f469b82c2a950e14f0603526c5",
+  "conditions": {
+    "scenario": "multi-user-search-replay-v1",
+    "boundary": "authenticated-http-mcp",
+    "harness_version": "replay-v1",
+    "dataset_sha256": "c77fa7f1fde27d6a9fa51c6555546e3a13efadd584938e01d788e8a9d48289f4",
+    "query_sha256": "35ce31a325419076c63db27119ffd16230fc330149f84d010f63d140d78307af",
+    "answers_sha256": "a18ce0804678aa3d1fc3e884423ada0658e45fb56a9731ed390ce41ea678050b",
+    "db": "fixture-postgresql",
+    "jvm": "fixture-jdk",
+    "machine": "fixture-host",
+    "top_k": 3,
+    "concurrency": 2,
+    "warmup": 1,
+    "requests_per_user": 2,
+    "pairs": 5
+  },
+  "answers": {
+    "A": {
+      "required": [
+        "private-A",
+        "shared"
+      ],
+      "allowed": [
+        "private-A",
+        "shared"
+      ]
+    },
+    "B": {
+      "required": [
+        "private-B",
+        "shared"
+      ],
+      "allowed": [
+        "private-B",
+        "shared"
+      ]
+    }
+  },
+  "pairs": [
+    {"pair": 1, "order": "AB", "samples": [
+      {"user": "A", "query_id": "search", "iteration": 1, "status": "ok", "elapsed_ns": 4000000, "results": ["private-A", "shared"]},
+      {"user": "B", "query_id": "search", "iteration": 1, "status": "ok", "elapsed_ns": 5000000, "results": ["private-B", "shared"]},
+      {"user": "A", "query_id": "search", "iteration": 2, "status": "ok", "elapsed_ns": 6000000, "results": ["private-A", "shared"]},
+      {"user": "B", "query_id": "search", "iteration": 2, "status": "ok", "elapsed_ns": 7000000, "results": ["private-B", "shared"]}
+    ]},
+    {"pair": 2, "order": "BA", "samples": [
+      {"user": "A", "query_id": "search", "iteration": 1, "status": "ok", "elapsed_ns": 3000000, "results": ["private-A", "shared"]},
+      {"user": "B", "query_id": "search", "iteration": 1, "status": "ok", "elapsed_ns": 4000000, "results": ["private-B", "shared"]},
+      {"user": "A", "query_id": "search", "iteration": 2, "status": "ok", "elapsed_ns": 5000000, "results": ["private-A", "shared"]},
+      {"user": "B", "query_id": "search", "iteration": 2, "status": "ok", "elapsed_ns": 6000000, "results": ["private-B", "shared"]}
+    ]},
+    {"pair": 3, "order": "AB", "samples": [
+      {"user": "A", "query_id": "search", "iteration": 1, "status": "ok", "elapsed_ns": 6000000, "results": ["private-A", "shared"]},
+      {"user": "B", "query_id": "search", "iteration": 1, "status": "ok", "elapsed_ns": 7000000, "results": ["private-B", "shared"]},
+      {"user": "A", "query_id": "search", "iteration": 2, "status": "ok", "elapsed_ns": 8000000, "results": ["private-A", "shared"]},
+      {"user": "B", "query_id": "search", "iteration": 2, "status": "ok", "elapsed_ns": 9000000, "results": ["private-B", "shared"]}
+    ]},
+    {"pair": 4, "order": "BA", "samples": [
+      {"user": "A", "query_id": "search", "iteration": 1, "status": "ok", "elapsed_ns": 5000000, "results": ["private-A", "shared"]},
+      {"user": "B", "query_id": "search", "iteration": 1, "status": "ok", "elapsed_ns": 6000000, "results": ["private-B", "shared"]},
+      {"user": "A", "query_id": "search", "iteration": 2, "status": "ok", "elapsed_ns": 7000000, "results": ["private-A", "shared"]},
+      {"user": "B", "query_id": "search", "iteration": 2, "status": "ok", "elapsed_ns": 8000000, "results": ["private-B", "shared"]}
+    ]},
+    {"pair": 5, "order": "AB", "samples": [
+      {"user": "A", "query_id": "search", "iteration": 1, "status": "ok", "elapsed_ns": 8000000, "results": ["private-A", "shared"]},
+      {"user": "B", "query_id": "search", "iteration": 1, "status": "ok", "elapsed_ns": 9000000, "results": ["private-B", "shared"]},
+      {"user": "A", "query_id": "search", "iteration": 2, "status": "ok", "elapsed_ns": 10000000, "results": ["private-A", "shared"]},
+      {"user": "B", "query_id": "search", "iteration": 2, "status": "ok", "elapsed_ns": 11000000, "results": ["private-B", "shared"]}
+    ]}
+  ]
+}

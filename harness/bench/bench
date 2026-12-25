@@ -1,0 +1,18 @@
+#!/bin/sh
+set -eu
+
+case "${1:-}" in
+    run|compare)
+        command=$1
+        shift
+        case "$command" in
+            run) module=runner ;;
+            compare) module=compare ;;
+        esac
+        exec python3 "$(dirname "$0")/$module.py" "$@"
+        ;;
+    *)
+        echo 'Usage: bench run --out DIR [options] | bench compare BASE.json CAND.json [options]' >&2
+        exit 2
+        ;;
+esac

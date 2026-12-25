@@ -1,6 +1,6 @@
 # harness
 
-A black-box test harness for the SCOS server, plus the golden fixtures the backend tests read. It does not depend on the backend module. It starts the server as a process and talks to it only through the four MCP tools over stdio JSON-RPC.
+A black-box test harness for the SCOS server, plus the golden fixtures the backend tests read. The golden-call suite starts the server as a process and calls MCP tools over stdio JSON-RPC. The [multi-user search benchmark](bench/README.md) exercises the daemon over authenticated HTTP and can replay saved samples offline.
 
 ## Run
 
